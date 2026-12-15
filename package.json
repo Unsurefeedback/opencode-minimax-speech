@@ -1,0 +1,47 @@
+{
+  "name": "opencode-minimax-speech",
+  "version": "0.1.0",
+  "description": "MiniMax Text-to-Speech provider and MCP tools for Magpie and OpenCode",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": {
+    ".": "./index.mjs",
+    "./server": "./server.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "server.mjs",
+    "lib",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "magpie",
+    "opencode",
+    "opencode-plugin",
+    "mcp",
+    "minimax",
+    "text-to-speech",
+    "tts"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Unsurefeedback/opencode-minimax-speech.git"
+  },
+  "homepage": "https://github.com/Unsurefeedback/opencode-minimax-speech#readme",
+  "bugs": {
+    "url": "https://github.com/Unsurefeedback/opencode-minimax-speech/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "smoke": "node scripts/smoke-live.mjs",
+    "check:syntax": "node --check index.mjs && node --check server.mjs"
+  },
+  "magpie": {
+    "maxConcurrency": 2
+  }
+}
