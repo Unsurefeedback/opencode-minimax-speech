@@ -42,6 +42,8 @@ magpie plugin add github:Unsurefeedback/opencode-minimax-speech
 
 打开 Magpie 的 **插件 → 已安装**，找到 **MiniMax Speech**，点击登录。
 
+> **Magpie 0.1.6517 编辑器提示**：这是一个纯语音供应商，没有聊天模型。如果打开供应商设置时看到红色提示「请先选择模型」，把模型区顶部的模式从「仅所选」切回「供应商列表」，保留下方「文字转语音」里的 8 个勾选，再点击「保存」。切回后保存即可，语音模型仍会出现在 `设置 → 模型 → 文字转语音`，`/v1/audio/speech` 可正常调用。
+
 ### 登录
 
 登录框支持两项凭据，至少填一项：
@@ -284,6 +286,8 @@ On macOS, if the `magpie` CLI is not in `PATH`:
 ```
 
 Then open **Plugins → Installed** in Magpie, find **MiniMax Speech**, and sign in.
+
+> **Magpie 0.1.6517 editor note**: this is a speech-only provider with no chat models. If the provider editor shows the red “Pick a model first.” warning, switch the model mode at the top from “Picked only” back to “Vendor's list”, keep the eight “Text to speech” models ticked below, and click **Save**. The speech models remain available under **Settings → Models → Speech → Text to speech**, and `/v1/audio/speech` works normally.
 
 ### Sign in
 
